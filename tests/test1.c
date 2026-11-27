@@ -17,7 +17,7 @@ void printf_skip(...) {}
   char buf[STRINT_##bits ];\
   char correct[128];\
   snprintf(correct, sizeof(correct), "%" fmt, num);\
-  if (strcmp( func (buf, num, NULL), correct) == 0) tprintf("\e[0;92mpass: %s(%s)\e[0m\n", #func, correct);\
+  if (strcmp( func (buf, num), correct) == 0) tprintf("\e[0;92mpass: %s(%s)\e[0m\n", #func, correct);\
   else {\
     tprintf("\e[1;91mfail: %s(%s) -> '%s'\n\e[0m", #func, num, buf); \
     error++;\
